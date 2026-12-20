@@ -1,7 +1,7 @@
 [package]
 name = "excalidraw-app"
 version = "0.1.0"
-description = "Excalidraw-App — Desktop whiteboard built with Tauri v2 and Excalidraw"
+description = "Excalidraw linux desktop wrapper"
 authors = ["Excalidraw-App"]
 edition = "2021"
 

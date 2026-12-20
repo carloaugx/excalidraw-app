@@ -2,7 +2,7 @@
   "name": "excalidraw-app",
   "private": true,
   "version": "0.1.0",
-  "description": "Excalidraw-App — Desktop whiteboard app built with Tauri v2 and Excalidraw",
+  "description": "Excalidraw linux desktop wrapper",
   "type": "module",
   "scripts": {
     "dev": "vite",

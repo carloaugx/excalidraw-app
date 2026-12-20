@@ -14,6 +14,8 @@
 
 This project uses the open-source codebase from **[Excalidraw](https://github.com/excalidraw/excalidraw)** (`https://github.com/excalidraw/excalidraw`), embedding its official package (`@excalidraw/excalidraw`) and adapting it to run locally on a **Linux desktop machine** in **AppImage** format — completely offline, with native file dialogs and no browser required.
 
+This project was generated using the AI tool **Antigravity**.
+
 ## Features
 
 - **Full Excalidraw canvas offline** — hand-drawn style, shapes, arrows, text, frames, libraries, and bundled fonts/locales copied locally inside the build
